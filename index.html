@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio d’Abdalah DIBOGO, étudiant en informatique à l’EPSI Lyon et candidat à un stage en réseaux et télécommunications.">
+<title>Abdalah DIBOGO | Portfolio</title>
+<style>
+:root{--wine:#79213b;--deep:#411528;--rose:#ad526c;--paper:#fbf8f6;--ink:#27242b;--muted:#615760;--line:#e4d7da;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Segoe UI",Arial,sans-serif}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid #c57d48;outline-offset:4px}
+.wrap{width:min(1120px,calc(100% - 48px));margin:auto}
+nav{position:sticky;top:0;z-index:5;background:rgba(251,248,246,.97);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:68px}
+.brand{font-weight:800;letter-spacing:.04em;color:var(--wine);text-decoration:none;font-size:19px}
+.links{display:flex;gap:22px;flex-wrap:wrap}.links a{text-decoration:none;font-size:14px;font-weight:650;color:var(--muted)}
+.links a:hover{color:var(--wine)}
+.hero{background:linear-gradient(120deg,var(--deep),var(--wine) 75%,#9c405c);color:white;overflow:hidden;position:relative}
+.hero:after{content:"";position:absolute;pointer-events:none;width:420px;height:420px;right:-175px;top:-190px;border:1px solid #ffffff35;border-radius:50%;box-shadow:0 0 0 28px #ffffff0c,0 0 0 58px #ffffff0c,0 0 0 90px #ffffff0c}
+.hero-inner{padding:76px 0 80px;position:relative;z-index:1}
+.eyebrow{font-size:12px;font-weight:750;letter-spacing:.18em;text-transform:uppercase}
+.hero .eyebrow{color:#f3d9df}.hero h1{font:italic 700 clamp(42px,7vw,82px)/1.08 Georgia,serif;margin:18px 0 12px}
+.hero h2{font-size:clamp(20px,3vw,30px);margin:0 0 16px;font-weight:550}
+.hero p{max-width:680px;color:#fae8ed;font-size:18px;margin:0 0 28px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.button{display:inline-block;border:1px solid transparent;padding:11px 20px;border-radius:8px;text-decoration:none;font-weight:700;font-size:15px}
+.primary{background:white;color:var(--wine)}.secondary{border-color:#ffffff75;color:white}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+.section-head{margin-bottom:24px}.section-head .eyebrow{color:var(--wine)}
+h2{font:700 clamp(26px,4vw,39px)/1.2 Georgia,serif;color:var(--deep);margin:6px 0 0}
+h3{font-size:20px;line-height:1.35;color:var(--deep);margin:0 0 9px}
+p{margin:0 0 14px}.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:24px;box-shadow:0 4px 16px #41152808}
+.card p:last-child{margin-bottom:0}
+.tag{display:inline-block;border-radius:20px;padding:3px 11px;background:#f4e5e9;color:var(--wine);font-size:13px;font-weight:700;margin:3px 4px 3px 0}
+.project-no{color:var(--rose);font-size:13px;font-weight:750;letter-spacing:.12em;margin-bottom:12px}
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:start}
+.list{margin:0;padding-left:20px}.list li{margin:5px 0}
+.facts{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}.fact{background:#ffffff12;border:1px solid #ffffff35;border-radius:8px;padding:6px 12px;font-size:14px}
+.contact{background:#f1e4e8}.contact a{color:var(--wine);font-weight:700;overflow-wrap:anywhere}
+footer{padding:22px 0;color:var(--muted);font-size:14px}
+@media(max-width:720px){.wrap{width:min(100% - 32px,1120px)}.nav{align-items:flex-start;flex-direction:column;gap:6px;padding:12px 0}.links{gap:12px}.hero-inner{padding:48px 0}.grid,.split{grid-template-columns:1fr}section{padding:36px 0}html{scroll-padding-top:115px}}
+@media print{nav,.actions{display:none}.hero{background:white;color:var(--ink)}.hero p,.hero .eyebrow,.hero h2{color:var(--ink)}.card{break-inside:avoid}section{padding:20px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="Navigation principale"><div class="wrap nav">
+<a class="brand" href="#accueil">AD / Portfolio</a>
+<div class="links"><a href="#profil">Profil</a><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a><a href="#contact">Contact</a></div>
+</div></nav>
+<header class="hero" id="accueil"><div class="wrap hero-inner">
+<div class="eyebrow">Portfolio personnel · Lyon</div>
+<h1>Abdalah DIBOGO</h1>
+<h2>Étudiant en informatique · Projet ingénieur télécom</h2>
+<p>En première année à l’EPSI Lyon, je m’intéresse aux réseaux, aux systèmes et aux télécommunications. Je recherche un stage pour mettre mes connaissances en pratique et apprendre auprès de professionnels.</p>
+<div class="actions"><a class="button primary" href="#projets">Découvrir mes projets</a><a class="button secondary" href="#contact">Me contacter</a></div>
+<div class="facts"><span class="fact">Stage · Mars – avril</span><span class="fact">Lyon</span></div>
+</div></header>
+<main>
+<section id="profil"><div class="wrap">
+<div class="section-head"><div class="eyebrow">01 · À propos</div><h2>Mon profil</h2></div>
+<div class="split"><div><p>Je souhaite orienter mon parcours vers les télécommunications et les réseaux. Mes études me permettent de développer mes connaissances en programmation, bases de données, systèmes et infrastructures réseau.</p>
+<p>Rigoureux et curieux, j’aime comprendre le fonctionnement des technologies et progresser par la pratique. Je travaille avec autonomie et apprécie les projets en équipe.</p></div>
+<div class="card"><h3>Mon objectif de stage</h3><p class="muted">Intégrer une entreprise dans les domaines des réseaux, des systèmes ou des télécommunications pour acquérir une première expérience de terrain et préparer mon projet d’ingénieur télécom.</p></div></div>
+</div></section>
+<section id="projets"><div class="wrap">
+<div class="section-head"><div class="eyebrow">02 · Réalisations</div><h2>Projets informatiques</h2></div>
+<div class="grid">
+<article class="card"><div class="project-no">PROJET 01</div><h3>Base de données Animal Crossing</h3><p>Conception du modèle de données, création des tables et développement d’une interface de recherche multicritères.</p><span class="tag">PHP</span><span class="tag">MySQL</span></article>
+<article class="card"><div class="project-no">PROJET 02</div><h3>Travaux pratiques Cisco Packet Tracer</h3><p>Configuration d’équipements réseau, adressage IP, tests de connectivité, routage et dépannage.</p><span class="tag">Packet Tracer</span><span class="tag">Réseaux</span></article>
+<article class="card"><div class="project-no">PROJET 03</div><h3>Projet d’architecture réseau</h3><p>Participation à la mise en place d’une architecture réseau dans le cadre de ma formation.</p><span class="tag">Infrastructure</span><span class="tag">Travail en équipe</span></article>
+<article class="card"><div class="project-no">PROJET 04</div><h3>Gestion de versions avec Git</h3><p>Utilisation de commits, branches, fusions et synchronisation de projets informatiques.</p><span class="tag">Git</span><span class="tag">GitHub</span></article>
+</div></div></section>
+<section id="competences"><div class="wrap">
+<div class="section-head"><div class="eyebrow">03 · Savoir-faire</div><h2>Compétences</h2></div>
+<div class="grid">
+<div class="card"><h3>Développement</h3><p><span class="tag">Python</span><span class="tag">C++</span><span class="tag">HTML / CSS</span><span class="tag">PHP</span><span class="tag">SQL</span><span class="tag">MySQL</span></p></div>
+<div class="card"><h3>Réseaux et systèmes</h3><p><span class="tag">TCP/IP</span><span class="tag">VLAN</span><span class="tag">Adressage IP</span><span class="tag">Routage</span><span class="tag">Linux</span><span class="tag">Cisco Packet Tracer</span></p></div>
+<div class="card"><h3>Outils</h3><p><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span></p></div>
+<div class="card"><h3>Qualités et langues</h3><p>Rigueur, curiosité technique, autonomie, organisation, persévérance et travail en équipe.</p><p class="muted">Français courant · Anglais intermédiaire</p></div>
+</div></div></section>
+<section id="parcours"><div class="wrap">
+<div class="section-head"><div class="eyebrow">04 · Parcours</div><h2>Formation et expérience</h2></div>
+<div class="grid">
+<div class="card"><div class="project-no">2026 – 2027</div><h3>Première année d’informatique</h3><p class="muted">EPSI Lyon</p><p>Baccalauréat série D.</p></div>
+<div class="card"><div class="project-no">2024 – 2025</div><h3>Employé polyvalent en boutique</h3><p class="muted">Commerce de proximité, Lyon</p><p>Accueil et conseil client, vente, encaissement, rangement et réapprovisionnement des rayons.</p></div>
+</div>
+<p class="muted" style="margin-top:22px">Centres d’intérêt · Télécommunications, réseaux informatiques, technologies numériques et football.</p>
+</div></section>
+<section class="contact" id="contact"><div class="wrap">
+<div class="section-head"><div class="eyebrow">05 · Échangeons</div><h2>Contact</h2></div>
+<p>Vous proposez un stage en réseaux, systèmes ou télécommunications ? Je serais heureux d’échanger avec vous sur mon parcours et vos besoins.</p>
+<p><a href="mailto:dibogoabdalah@gmail.com">dibogoabdalah@gmail.com</a><br><a href="tel:+33780874911">07 80 87 49 11</a><br>Lyon</p>
+</div></section>
+</main>
+<footer><div class="wrap">Abdalah DIBOGO · Portfolio personnel</div></footer>
+</body>
+</html>
